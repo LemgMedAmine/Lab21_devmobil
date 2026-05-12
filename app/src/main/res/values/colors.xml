@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Commentaire Mohammed Amine Lemghili : palette principale bleu/vert pour toute l'application. -->
+    <color name="colorPrimary">#0B6FAE</color>
+    <color name="colorPrimaryDark">#064E7A</color>
+    <color name="colorAccent">#12B886</color>
+
+    <color name="blue_900">#063B5C</color>
+    <color name="blue_700">#0B6FAE</color>
+    <color name="blue_500">#1594D2</color>
+    <color name="blue_100">#DDF3FF</color>
+
+    <color name="green_700">#0A7A5C</color>
+    <color name="green_500">#12B886</color>
+    <color name="green_100">#DDF8EF</color>
+
+    <color name="screen_background">#F4FBFA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#12313F</color>
+    <color name="text_secondary">#486873</color>
+    <color name="divider_soft">#CBE7E8</color>
+</resources>

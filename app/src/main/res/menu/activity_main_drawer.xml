@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <!-- Commentaire Mohammed Amine Lemghili : menus principaux demandes dans le TP des capteurs. -->
+        <item
+            android:id="@+id/menu_sensors"
+            android:icon="@drawable/ic_sensors"
+            android:title="@string/menu_list" />
+        <item
+            android:id="@+id/menu_temperature"
+            android:icon="@mipmap/temp"
+            android:title="@string/menu_temp" />
+        <item
+            android:id="@+id/menu_humidity"
+            android:icon="@mipmap/humd"
+            android:title="@string/menu_humid" />
+        <item
+            android:id="@+id/menu_proximity"
+            android:icon="@mipmap/proximity"
+            android:title="@string/menu_proximity" />
+        <item
+            android:id="@+id/menu_magnetic"
+            android:icon="@mipmap/magnetic"
+            android:title="@string/menu_magnetic" />
+
+        <!-- Commentaire Mohammed Amine Lemghili : capteurs de mouvement ajoutes pour la suite du TP. -->
+        <item
+            android:id="@+id/menu_accelerometer"
+            android:icon="@drawable/ic_baseline_screen_rotation_24"
+            android:title="@string/menu_accelerometer" />
+        <item
+            android:id="@+id/menu_gravity"
+            android:icon="@drawable/ic_baseline_screen_rotation_24"
+            android:title="@string/menu_gravity" />
+        <item
+            android:id="@+id/menu_gyroscope"
+            android:icon="@drawable/ic_baseline_screen_rotation_24"
+            android:title="@string/menu_gyroscope" />
+        <item
+            android:id="@+id/menu_steps"
+            android:icon="@drawable/ic_sensors"
+            android:title="@string/menu_steps" />
+        <item
+            android:id="@+id/menu_compass"
+            android:icon="@mipmap/compass"
+            android:title="@string/menu_compass" />
+        <item
+            android:id="@+id/menu_activity"
+            android:icon="@drawable/ic_sensors"
+            android:title="@string/menu_activity" />
+    </group>
+
+</menu>

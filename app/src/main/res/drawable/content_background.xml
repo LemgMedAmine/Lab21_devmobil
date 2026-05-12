@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Commentaire Mohammed Amine Lemghili : fond clair avec nuance verte/bleue pour les ecrans de capteurs. -->
+    <gradient
+        android:angle="270"
+        android:endColor="@color/green_100"
+        android:startColor="@color/blue_100"
+        android:type="linear" />
+</shape>

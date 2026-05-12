@@ -1,0 +1,10 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Commentaire Mohammed Amine Lemghili : header du Drawer harmonise avec le bleu et le vert. -->
+    <gradient
+        android:angle="135"
+        android:centerColor="@color/blue_500"
+        android:endColor="@color/green_500"
+        android:startColor="@color/blue_900"
+        android:type="linear" />
+</shape>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Commentaire Mohammed Amine Lemghili : item actif en vert, item normal en bleu fonce. -->
+    <item android:state_checked="true" android:color="@color/green_500" />
+    <item android:color="@color/blue_900" />
+</selector>
